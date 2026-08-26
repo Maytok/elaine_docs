@@ -40,7 +40,7 @@ const config: Config = {
     navbar: {
       title: "Manual del usuario",
       items: [
-        { to: "/", label: "Inicio", position: "left" },
+        { href: "/", label: "Inicio", position: "left" },
         {
           // Reemplaza por la URL pública del backoffice de la organización.
           href: "https://ilia.maytok.com",
