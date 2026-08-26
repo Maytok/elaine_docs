@@ -9,8 +9,9 @@ const config: Config = {
   url: "https://docs.ilia.maytok.com",
   baseUrl: "/",
 
-  organizationName: "tu-org",
+  organizationName: "Maytok",
   projectName: "elaine-docs",
+  trailingSlash: false,
 
   onBrokenLinks: "throw",
   onBrokenMarkdownLinks: "warn",
